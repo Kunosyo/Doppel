@@ -15,6 +15,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import dev.doppel.data.Profile
+import androidx.compose.runtime.saveable.rememberSaveable
 import dev.doppel.ui.*
 
 class MainActivity : ComponentActivity() {
